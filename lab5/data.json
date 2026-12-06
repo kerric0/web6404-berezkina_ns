@@ -1,0 +1,18 @@
+{
+  "/crops": {
+    "get": {
+      "data": [
+        { "name": "Пастернак", "season": "Весна", "days": 4, "price": 35 },
+        { "name": "Картофель", "season": "Весна", "days": 6, "price": 80 },
+        { "name": "Клубника", "season": "Весна", "days": 8, "price": 120 },
+        { "name": "Дыня", "season": "Лето", "days": 12, "price": 250 },
+        { "name": "Тыква", "season": "Осень", "days": 13, "price": 320 }
+      ]
+    }
+  },
+  "/applications": {
+    "post": {
+      "received": true
+    }
+  }
+}
